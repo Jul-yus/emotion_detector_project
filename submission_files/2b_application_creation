@@ -1,0 +1,7 @@
+Python 3.10.12 (main, Jun 11 2023, 10:51:12)
+[GCC 11.2.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from EmotionDetection.emotion_detection import emotion_detector
+>>> emotion_detector("I hate when this happens")
+'{\n  "emotionPredictions": [\n    {\n      "emotion": {\n        "anger": 0.354122,\n        "disgust": 0.052123,\n        "fear": 0.123512,\n        "joy": 0.005123,\n        "sadness": 0.465120\n      },\n      "target": ""\n    }\n  ]\n}'
+>>> quit()

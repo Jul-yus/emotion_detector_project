@@ -1,0 +1,8 @@
+Python 3.10.12 (main, Jun 11 2023, 10:51:12)
+[GCC 11.2.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import EmotionDetection
+>>> from EmotionDetection.emotion_detection import emotion_detector
+>>> emotion_detector("I am so happy")
+{'anger': 0.005123, 'disgust': 0.000045, 'fear': 0.000312, 'joy': 0.984124, 'sadness': 0.010123, 'dominant_emotion': 'joy'}
+>>> quit()
